@@ -78,16 +78,6 @@ cd RestGen-Ai
 
   * **GitHub Repo:** `RestGen-Ai`
   * **Clone via HTTPS:** `git clone https://github.com/Vinayak24Patil/RestGen-Ai.git`
-
------
-
-## 📌 Roadmap
-
-  * [ ] Add support for different database types (e.g., MongoDB).
-  * [ ] Introduce more customization options (e.g., validation annotations).
-  * [ ] Integrate a frontend framework (e.g., React, Vue).
-  * [ ] Expand to generate GraphQL APIs.
-
 -----
 
 ## 🤝 Contributing
